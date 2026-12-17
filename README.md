@@ -16,3 +16,11 @@ Make any script executable and symlink it to `/usr/local/bin` to run it globally
 chmod +x <script_name>
 sudo ln -sf "\$(pwd)/<script_name>" /usr/local/bin/<command_name>
 ```
+
+## One-Command Installation
+Clone the repository and run the setup script:
+```bash
+git clone https://github.com<your-username>/linux-cli-toolkit.git
+cd linux-cli-toolkit
+./install.sh
+```
